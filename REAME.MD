@@ -86,3 +86,9 @@ En el siguiente enlace se presenta la sustentación del proyecto y el funcionami
 ## Ejecución del programa
 
 Para ejecutar el proyecto se debe abrir el archivo Main.java en Visual Studio Code y ejecutar el programa utilizando el JDK de Eclipse Temurin. El programa solicitará al usuario los valores necesarios mediante la consola.
+
+## Autor
+
+Alejandro García
+
+Proyecto realizado como evidencia de aprendizaje sobre manipulación de vectores en Java.
