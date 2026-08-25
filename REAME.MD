@@ -81,3 +81,8 @@ Aquí se evidencia el cálculo de la suma total, el promedio y los valores que s
 En el siguiente enlace se presenta la sustentación del proyecto y el funcionamiento de cada una de las funcionalidades solicitadas:
 
 [Ver video de sustentación](AQUI_VA_EL_ENLACE_DEL_VIDEO)
+
+
+## Ejecución del programa
+
+Para ejecutar el proyecto se debe abrir el archivo Main.java en Visual Studio Code y ejecutar el programa utilizando el JDK de Eclipse Temurin. El programa solicitará al usuario los valores necesarios mediante la consola.
