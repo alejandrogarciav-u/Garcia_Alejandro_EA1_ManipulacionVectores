@@ -69,11 +69,11 @@ Aquí se evidencia el cálculo de la suma total, el promedio y los valores que s
 
 ### Captura 1 - Vector y búsqueda
 
-![Captura 1](Capturas/Captura1.png)
+![Captura 1](capturas/captura1.png)
 
 ### Captura 2 - Operaciones del vector
 
-![Captura 2](Capturas/Captura2.png)
+![Captura 2](capturas/captura2.png)
 
 
 ## Video de sustentación
