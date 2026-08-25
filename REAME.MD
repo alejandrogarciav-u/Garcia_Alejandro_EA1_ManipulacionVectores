@@ -69,11 +69,11 @@ Aquí se evidencia el cálculo de la suma total, el promedio y los valores que s
 
 ### Captura 1 - Vector y búsqueda
 
-![Captura 1](capturas/captura1.png)
+![Captura 1](capturas/Captura1.png)
 
 ### Captura 2 - Operaciones del vector
 
-![Captura 2](capturas/captura2.png)
+![Captura 2](capturas/Captura2.png)
 
 
 ## Video de sustentación
@@ -92,3 +92,5 @@ Para ejecutar el proyecto se debe abrir el archivo Main.java en Visual Studio Co
 Alejandro García
 
 Proyecto realizado como evidencia de aprendizaje sobre manipulación de vectores en Java.
+
+## arreglo mayuscula a minuscula con la palabra captura
