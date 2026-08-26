@@ -80,7 +80,7 @@ Aquí se evidencia el cálculo de la suma total, el promedio y los valores que s
 
 En el siguiente enlace se presenta la sustentación del proyecto y el funcionamiento de cada una de las funcionalidades solicitadas:
 
-[Ver video de sustentación](AQUI_VA_EL_ENLACE_DEL_VIDEO)
+[Ver video de sustentación](https://youtu.be/Ya9xPDoHnBA)
 
 
 ## Ejecución del programa
